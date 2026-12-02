@@ -48,7 +48,7 @@ Alternatively, you can link the files manually with `stow -t ~ home`.
 
 | Keybind | Action |
 | :--- | :--- |
-| `Super+Lshift+c` | Reload Sway and Waybar |
+| `Super+Lshift+r` | Reload Sway and Waybar |
 | `Super+Lalt+q` | Display power menu |
 | `Super+l` | Lock session |
 | `Super+Shift+e` | Exit wayland sesion |
