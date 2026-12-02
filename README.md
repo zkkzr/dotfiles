@@ -13,7 +13,7 @@ On Arch based systems the script installs the packages from [pkglist.txt](pkglis
 ~~~bash
 git clone https://github.com/zkkzr/dotfiles.git ~/dotfiles
 cd ~/dotfiles
-sh install.sh
+bash install.sh
 ~~~
 
 Alternatively, you can link the files manually with `stow -t ~ home`.
@@ -51,7 +51,7 @@ Alternatively, you can link the files manually with `stow -t ~ home`.
 | `Super+Lshift+r` | Reload Sway and Waybar |
 | `Super+Lalt+q` | Display power menu |
 | `Super+l` | Lock session |
-| `Super+Shift+e` | Exit wayland session |
+| `Super+Lshift+e` | Exit wayland session |
 
 Keybinds are listed under [General Keybinds](https://github.com/zkkzr/dotfiles/blob/main/home/.config/sway/config#L89) Section In main sway config
 
