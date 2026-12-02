@@ -30,7 +30,7 @@ Alternatively, you can link the files manually with `stow -t ~ home`.
 | `Super+f` | File manager | Thunar |
 | `Super+Lalt+f` | Terminal File manager | nnn |
 | `Super+Lshift+s` | Screenshooter | Custom script |
-| `Super+Lshift+c | Color Picker | hyprpicker | 
+| `Super+Lshift+c` | Color Picker | hyprpicker | 
 | `Super+Enter` | Launcher | rofi drun |
 
 ### Window Management
@@ -51,7 +51,7 @@ Alternatively, you can link the files manually with `stow -t ~ home`.
 | `Super+Lshift+r` | Reload Sway and Waybar |
 | `Super+Lalt+q` | Display power menu |
 | `Super+l` | Lock session |
-| `Super+Shift+e` | Exit wayland sesion |
+| `Super+Shift+e` | Exit wayland session |
 
 Keybinds are listed under [General Keybinds](https://github.com/zkkzr/dotfiles/blob/main/home/.config/sway/config#L89) Section In main sway config
 
